@@ -1,0 +1,48 @@
+# =============================================
+# 根目录通用忽略规则
+# =============================================
+
+# 操作系统
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+
+# IDE
+.idea/
+.vscode/
+*.sublime-*
+
+# AI Code IDE
+.codebuddy/
+.codebuddy/**
+.cody/
+.cody/**
+.aider/
+.aider/**
+cursor/)
+cursor/**
+windsurf/)
+windsurf/**
+Continue/)
+Continue/**
+
+# 日志
+*.log
+logs/
+
+# 数据库（共享）
+*.sqlite
+*.db
+*.sqlite3
+
+# 敏感配置
+.env
+.env.*
+!.env.example
+
+# 临时文件
+tmp/
+temp/
+*.tmp

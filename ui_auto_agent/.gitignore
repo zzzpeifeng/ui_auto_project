@@ -1,0 +1,75 @@
+# =============================================
+# Python 项目忽略规则 - ui_auto_agent
+# =============================================
+
+# -------------------- Python --------------------
+# 字节码
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# 构建产物
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# 虚拟环境
+venv/
+env/
+ENV/
+.venv/
+
+# -------------------- 测试 --------------------
+# pytest
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
+*.cover
+
+# -------------------- 日志与缓存 --------------------
+*.log
+logs/
+.mypy_cache/
+.pytype/
+ruff_cache/
+
+# -------------------- IDE --------------------
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# -------------------- AI Code IDE --------------------
+.codebuddy/
+.codebuddy/**
+.cody/
+.cody/**
+.aider/
+.aider/**
+cursor/)
+cursor/**
+windsurf/)
+windsurf/**
+Continue/)
+Continue/**
+
+.env
+.env.*
+.secrets/
+credentials.json

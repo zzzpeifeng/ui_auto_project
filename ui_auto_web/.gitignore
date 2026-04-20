@@ -1,0 +1,70 @@
+# =============================================
+# Vue/Vite 前端忽略规则 - ui_auto_web
+# =============================================
+
+# -------------------- 依赖 --------------------
+node_modules/
+.pnpm-store/
+
+# -------------------- 构建产物 --------------------
+dist/
+dist-ssr/
+*.local
+
+# -------------------- Vite --------------------
+.vite/
+.env
+.env.*
+!.env.example
+
+# -------------------- 日志 --------------------
+*.log
+npm-debug.log*
+pnpm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# -------------------- 测试 --------------------
+coverage/
+.nyc_output/
+*.lcov
+*.test-results.xml
+junit.xml
+
+# -------------------- 缓存 --------------------
+.cache/
+.eslintcache
+.prettiercache
+.vuepress/dist/
+
+# -------------------- 临时文件 --------------------
+tmp/
+temp/
+*.tmp
+
+# -------------------- IDE --------------------
+.idea/
+.vscode/
+*.swp
+*.swo
+*.sublime-*
+
+# -------------------- AI Code IDE --------------------
+.codebuddy/
+.codebuddy/**
+.cody/
+.cody/**
+.aider/
+.aider/**
+cursor/)
+cursor/**
+windsurf/)
+windsurf/**
+Continue/)
+Continue/**
+
+# -------------------- 敏感文件 --------------------
+.env
+.env.*
+.env.local
+.env.*.local
